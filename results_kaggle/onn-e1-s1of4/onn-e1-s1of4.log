@@ -1,0 +1,31 @@
+[{"stream_name":"stdout","time":9.0476376,"data":"torch 2.11.0+cpu threads 2 owner=kaggle-user-05 commit=036542686634411aaa23c940f9b4978f4048339f\n"}
+,{"stream_name":"stderr","time":19.423514716,"data":"\r  0%|          | 0.00/9.91M [00:00\u003c?, ?B/s]\r 12%|█▏        | 1.18M/9.91M [00:00\u003c00:00, 11.0MB/s]\r100%|██████████| 9.91M/9.91M [00:00\u003c00:00, 59.0MB/s]\n"}
+,{"stream_name":"stderr","time":19.985602052,"data":"\r  0%|          | 0.00/28.9k [00:00\u003c?, ?B/s]\r100%|██████████| 28.9k/28.9k [00:00\u003c00:00, 1.57MB/s]\n"}
+,{"stream_name":"stderr","time":20.389809739,"data":"\r  0%|          | 0.00/1.65M [00:00\u003c?, ?B/s]\r 16%|█▌        | 262k/1.65M [00:00\u003c00:00, 2.34MB/s]\r100%|██████████| 1.65M/1.65M [00:00\u003c00:00, 8.02MB/s]\n"}
+,{"stream_name":"stderr","time":20.604711401,"data":"\r  0%|          | 0.00/4.54k [00:00\u003c?, ?B/s]\r100%|██████████| 4.54k/4.54k [00:00\u003c00:00, 11.4MB/s]\n"}
+,{"stream_name":"stdout","time":92.913865045,"data":"E1-mnist-n16-s1 done\n"}
+,{"stream_name":"stdout","time":161.592066853,"data":"E1-mnist-n16-s5 done\n"}
+,{"stream_name":"stdout","time":230.663940907,"data":"E1-mnist-n16-s9 done\n"}
+,{"stream_name":"stdout","time":352.66109989,"data":"E1-mnist-n32-s3 done\n"}
+,{"stream_name":"stdout","time":476.707564019,"data":"E1-mnist-n32-s7 done\n"}
+,{"stream_name":"stdout","time":758.352023569,"data":"E1-mnist-n64-s1 done\n"}
+,{"stream_name":"stdout","time":1023.283552834,"data":"E1-mnist-n64-s5 done\n"}
+,{"stream_name":"stdout","time":1291.060954568,"data":"E1-mnist-n64-s9 done\n"}
+,{"stream_name":"stderr","time":1292.899151105,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\r  0%|          | 65.5k/26.4M [00:00\u003c01:20, 329kB/s]\r  1%|          | 197k/26.4M [00:00\u003c00:35, 738kB/s] \r  1%|▏         | 393k/26.4M [00:00\u003c00:21, 1.20MB/s]\r  3%|▎         | 918k/26.4M [00:00\u003c00:13, 1.94MB/s]\r  8%|▊         | 2.10M/26.4M [00:00\u003c00:05, 4.60MB/s]\r 16%|█▌        | 4.13M/26.4M [00:00\u003c00:02, 8.97MB/s]\r 29%|██▉       | 7.77M/26.4M [00:00\u003c00:01, 16.7MB/s]\r 43%|████▎     | 11.4M/26.4M [00:01\u003c00:00, 22.4MB/s]\r 59%|█████▉    | 15.6M/26.4M [00:01\u003c00:00, 27.7MB/s]\r 75%|███████▍  | 19.7M/26.4M [00:01\u003c00:00, 31.6MB/s]\r 90%|█████████ | 23.8M/26.4M [00:01\u003c00:00, 34.2MB/s]\r100%|██████████| 26.4M/26.4M [00:01\u003c00:00, 20.2MB/s]\n"}
+,{"stream_name":"stderr","time":1293.867817161,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 304kB/s]\n"}
+,{"stream_name":"stderr","time":1295.183667588,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\r  1%|▏         | 65.5k/4.42M [00:00\u003c00:13, 334kB/s]\r  4%|▍         | 197k/4.42M [00:00\u003c00:05, 743kB/s] \r 10%|█         | 459k/4.42M [00:00\u003c00:03, 1.07MB/s]\r 28%|██▊       | 1.25M/4.42M [00:00\u003c00:01, 2.99MB/s]\r 67%|██████▋   | 2.98M/4.42M [00:00\u003c00:00, 7.13MB/s]\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 5.59MB/s]\n"}
+,{"stream_name":"stderr","time":1295.709553335,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 23.5MB/s]\n"}
+,{"stream_name":"stdout","time":1369.200472116,"data":"E1-fmnist-n16-s3 done\n"}
+,{"stream_name":"stdout","time":1439.418432425,"data":"E1-fmnist-n16-s7 done\n"}
+,{"stream_name":"stdout","time":1568.144605842,"data":"E1-fmnist-n32-s1 done\n"}
+,{"stream_name":"stdout","time":1693.268945004,"data":"E1-fmnist-n32-s5 done\n"}
+,{"stream_name":"stdout","time":1815.785677945,"data":"E1-fmnist-n32-s9 done\n"}
+,{"stream_name":"stdout","time":2090.316553754,"data":"E1-fmnist-n64-s3 done\n"}
+,{"stream_name":"stdout","time":2354.564017475,"data":"E1-fmnist-n64-s7 done\n"}
+,{"stream_name":"stderr","time":2359.399572704,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2359.399614778,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2359.941256161,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2359.941299515,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2361.074789466,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2362.770358108,"data":"[NbConvertApp] Writing 363462 bytes to __results__.html\n"}
+]

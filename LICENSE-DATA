@@ -1,0 +1,8 @@
+The released results (results_kaggle/, results/) and figures (paper/figs/) are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 The authors
+
+The MNIST, Fashion-MNIST and CIFAR-10 datasets are not redistributed here; the
+code downloads them from their original sources under their own terms.

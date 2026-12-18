@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":7.78418379,"data":"torch 2.11.0+cpu threads 2 owner=kaggle-user-04 commit=fde30b5ecfae18a10cdcc48b20aaa75fd1796fc8\n"}
+,{"stream_name":"stdout","time":14.748117435,"data":"reck 4 E(b=6) {'E_mean': 0.047184285415343606, 'E_sd': 0.011903523154962884, 'F_mean': 0.9982190244882204, 'pred': 0.048154026390778176}\n"}
+,{"stream_name":"stdout","time":20.369770902,"data":"reck 8 E(b=6) {'E_mean': 0.06623227130528397, 'E_sd': 0.01197565003765095, 'F_mean': 0.9960819280315155, 'pred': 0.06587591860003011}\n"}
+,{"stream_name":"stdout","time":33.908637712,"data":"reck 16 E(b=6) {'E_mean': 0.09079562911584793, 'E_sd': 0.009500915867449614, 'F_mean': 0.992138175587324, 'pred': 0.09154938251515334}\n"}
+,{"stream_name":"stdout","time":72.071764069,"data":"reck 32 E(b=6) {'E_mean': 0.12733492382824352, 'E_sd': 0.009604468168750047, 'F_mean': 0.9842626547833393, 'pred': 0.12831443805714926}\n"}
+,{"stream_name":"stdout","time":201.396998629,"data":"reck 64 E(b=6) {'E_mean': 0.1796693226490327, 'E_sd': 0.009994811867625016, 'F_mean': 0.9683541263695554, 'pred': 0.18064109766040026}\n"}
+,{"stream_name":"stdout","time":736.164807609,"data":"reck 128 E(b=6) {'E_mean': 0.25115767847807324, 'E_sd': 0.009202705190108552, 'F_mean': 0.9383161046435524, 'pred': 0.2548812046111263}\n"}
+,{"stream_name":"stderr","time":740.560327158,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":740.560363751,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":741.102595909,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":741.102628124,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":742.258442814,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":743.999158338,"data":"[NbConvertApp] Writing 353650 bytes to __results__.html\n"}
+]

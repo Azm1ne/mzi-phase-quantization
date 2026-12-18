@@ -1,0 +1,9 @@
+# Analysis + local re-runs (verified 2026-12-10, Python 3.12, CPU). Install with:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+# The released runs themselves were executed on Kaggle CPU kernels with torch 2.11.0+cpu, Python 3.13, 2 threads.
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.2.0

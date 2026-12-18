@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":7.054960926,"data":"torch 2.11.0+cpu threads 2 owner=kaggle-user-07 commit=03b7a406162809c55a8503d745efa4b3e2eca841\n"}
+,{"stream_name":"stderr","time":16.529761726,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\r 34%|███▍      | 8.95M/26.4M [00:00\u003c00:00, 89.5MB/s]\r 89%|████████▉ | 23.6M/26.4M [00:00\u003c00:00, 123MB/s] \r100%|██████████| 26.4M/26.4M [00:00\u003c00:00, 116MB/s]\n"}
+,{"stream_name":"stderr","time":17.070948691,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 2.64MB/s]\n"}
+,{"stream_name":"stderr","time":17.279429378,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 52.1MB/s]\n"}
+,{"stream_name":"stderr","time":17.466190385,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 23.2MB/s]\n"}
+,{"stream_name":"stdout","time":344.335161751,"data":"E2-fmnist-n32-reck-s6-qatnat-b7 done\n"}
+,{"stream_name":"stdout","time":652.459417824,"data":"E2-fmnist-n32-reck-s7-qatnat-b2 done\n"}
+,{"stream_name":"stdout","time":984.427785605,"data":"E2-fmnist-n32-reck-s7-qatnat-b8 done\n"}
+,{"stream_name":"stdout","time":1299.079839255,"data":"E2-fmnist-n32-reck-s8-qat-b6 done\n"}
+,{"stream_name":"stdout","time":1658.657324366,"data":"E2-fmnist-n32-reck-s8-natq-b4 done\n"}
+,{"stream_name":"stdout","time":1962.868523932,"data":"E2-fmnist-n32-reck-s8-qatnat-b3 done\n"}
+,{"stream_name":"stdout","time":2312.68386713,"data":"E2-fmnist-n32-reck-s9-ft done\n"}
+,{"stream_name":"stdout","time":2620.924498157,"data":"E2-fmnist-n32-reck-s9-qat-b5 done\n"}
+,{"stream_name":"stdout","time":2981.702269346,"data":"E2-fmnist-n32-reck-s9-nat-0.02 done\n"}
+,{"stream_name":"stdout","time":3337.411144338,"data":"E2-fmnist-n32-reck-s9-natq-b6 done\n"}
+,{"stream_name":"stdout","time":3645.14335578,"data":"E2-fmnist-n32-reck-s9-qatnat-b4 done\n"}
+,{"stream_name":"stdout","time":3970.744393871,"data":"E2-fmnist-n32-reck-s9-qatnat-b8 done\n"}
+,{"stream_name":"stderr","time":3975.661267528,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3975.661305488,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3976.026553903,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3976.026589956,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3977.068116879,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3978.54210643,"data":"[NbConvertApp] Writing 377167 bytes to __results__.html\n"}
+]

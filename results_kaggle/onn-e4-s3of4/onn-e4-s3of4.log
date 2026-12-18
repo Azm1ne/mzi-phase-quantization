@@ -1,0 +1,126 @@
+[{"stream_name":"stdout","time":7.139564299,"data":"torch 2.11.0+cpu threads 2 owner=kaggle-user-07 commit=80dafc6d909abd764b90c19e75c630fc27bfe187\n"}
+,{"stream_name":"stderr","time":17.993395298,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\r  0%|          | 65.5k/26.4M [00:00\u003c01:17, 338kB/s]\r  1%|          | 164k/26.4M [00:00\u003c01:00, 433kB/s] \r  2%|▏         | 623k/26.4M [00:00\u003c00:19, 1.30MB/s]\r  5%|▌         | 1.34M/26.4M [00:00\u003c00:09, 2.77MB/s]\r 12%|█▏        | 3.11M/26.4M [00:00\u003c00:03, 6.69MB/s]\r 16%|█▋        | 4.36M/26.4M [00:00\u003c00:02, 8.26MB/s]\r 34%|███▎      | 8.91M/26.4M [00:00\u003c00:00, 18.7MB/s]\r 48%|████▊     | 12.7M/26.4M [00:01\u003c00:00, 24.1MB/s]\r 63%|██████▎   | 16.6M/26.4M [00:01\u003c00:00, 28.6MB/s]\r 79%|███████▉  | 20.9M/26.4M [00:01\u003c00:00, 32.6MB/s]\r 93%|█████████▎| 24.6M/26.4M [00:01\u003c00:00, 33.9MB/s]\r100%|██████████| 26.4M/26.4M [00:01\u003c00:00, 19.0MB/s]\n"}
+,{"stream_name":"stderr","time":19.015753839,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 300kB/s]\n"}
+,{"stream_name":"stderr","time":20.301998007,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\r  1%|▏         | 65.5k/4.42M [00:00\u003c00:13, 333kB/s]\r  4%|▍         | 197k/4.42M [00:00\u003c00:07, 529kB/s] \r 17%|█▋        | 754k/4.42M [00:00\u003c00:02, 1.58MB/s]\r 53%|█████▎    | 2.33M/4.42M [00:00\u003c00:00, 5.10MB/s]\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 9.25MB/s]\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 5.59MB/s]\n"}
+,{"stream_name":"stderr","time":21.009084604,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 22.5MB/s]\n"}
+,{"stream_name":"stderr","time":23.456542349,"data":"/kaggle/working/src/sim/noise.py:44: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stderr","time":23.456581223,"data":"  return torch.sparse_coo_tensor([rows, cols], vals, (2 * k, 2 * k), dtype=torch.float64,\n"}
+,{"stream_name":"stdout","time":202.700280019,"data":"E4-fmnist-n32-clements-s1-a4-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":374.334080514,"data":"E4-fmnist-n32-clements-s2-a5-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":543.015042051,"data":"E4-fmnist-n32-clements-s3-a6-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":720.916809156,"data":"E4-fmnist-n32-clements-s5-a4-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":892.629572088,"data":"E4-fmnist-n32-clements-s6-a5-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":1059.808749398,"data":"E4-fmnist-n32-clements-s7-a6-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":1235.605041168,"data":"E4-fmnist-n32-clements-s9-a4-b3-e0.01 done\n"}
+,{"stream_name":"stdout","time":1406.399710612,"data":"E4-fmnist-n32-clements-s0-a5-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":1572.934837565,"data":"E4-fmnist-n32-clements-s1-a6-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":1750.80380061,"data":"E4-fmnist-n32-clements-s3-a4-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":1925.354524873,"data":"E4-fmnist-n32-clements-s4-a5-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":2092.889653198,"data":"E4-fmnist-n32-clements-s5-a6-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":2269.564359392,"data":"E4-fmnist-n32-clements-s7-a4-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":2440.785517707,"data":"E4-fmnist-n32-clements-s8-a5-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":2606.117263846,"data":"E4-fmnist-n32-clements-s9-a6-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":2782.024525675,"data":"E4-fmnist-n32-clements-s1-a4-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":2951.868154607,"data":"E4-fmnist-n32-clements-s2-a5-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":3119.128142726,"data":"E4-fmnist-n32-clements-s3-a6-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":3296.226726671,"data":"E4-fmnist-n32-clements-s5-a4-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":3472.191441226,"data":"E4-fmnist-n32-clements-s6-a5-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":3643.590678914,"data":"E4-fmnist-n32-clements-s7-a6-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":3822.740742284,"data":"E4-fmnist-n32-clements-s9-a4-b3-e0.05 done\n"}
+,{"stream_name":"stdout","time":3993.092257563,"data":"E4-fmnist-n32-clements-s0-a5-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":4160.771121601,"data":"E4-fmnist-n32-clements-s1-a6-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":4338.346545627,"data":"E4-fmnist-n32-clements-s3-a4-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":4509.060917643,"data":"E4-fmnist-n32-clements-s4-a5-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":4676.438316716,"data":"E4-fmnist-n32-clements-s5-a6-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":4854.890545601,"data":"E4-fmnist-n32-clements-s7-a4-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":5029.947583925,"data":"E4-fmnist-n32-clements-s8-a5-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":5198.766293366,"data":"E4-fmnist-n32-clements-s9-a6-b3-e0.1 done\n"}
+,{"stream_name":"stdout","time":5377.702199124,"data":"E4-fmnist-n32-clements-s1-a4-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":5548.899805949,"data":"E4-fmnist-n32-clements-s2-a5-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":5715.694852274,"data":"E4-fmnist-n32-clements-s3-a6-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":5893.058755718,"data":"E4-fmnist-n32-clements-s5-a4-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":6066.371036652,"data":"E4-fmnist-n32-clements-s6-a5-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":6238.601207574,"data":"E4-fmnist-n32-clements-s7-a6-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":6416.200394535,"data":"E4-fmnist-n32-clements-s9-a4-b4-e0.01 done\n"}
+,{"stream_name":"stdout","time":6586.789778137,"data":"E4-fmnist-n32-clements-s0-a5-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":6754.656578144,"data":"E4-fmnist-n32-clements-s1-a6-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":6932.098055476,"data":"E4-fmnist-n32-clements-s3-a4-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":7104.768263527,"data":"E4-fmnist-n32-clements-s4-a5-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":7274.741906524,"data":"E4-fmnist-n32-clements-s5-a6-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":7453.122170171,"data":"E4-fmnist-n32-clements-s7-a4-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":7625.863076657,"data":"E4-fmnist-n32-clements-s8-a5-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":7794.999208006,"data":"E4-fmnist-n32-clements-s9-a6-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":7974.413037716,"data":"E4-fmnist-n32-clements-s1-a4-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":8148.651608582,"data":"E4-fmnist-n32-clements-s2-a5-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":8317.658069091,"data":"E4-fmnist-n32-clements-s3-a6-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":8495.624203442,"data":"E4-fmnist-n32-clements-s5-a4-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":8669.337359539,"data":"E4-fmnist-n32-clements-s6-a5-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":8837.925479063,"data":"E4-fmnist-n32-clements-s7-a6-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":9016.520695476,"data":"E4-fmnist-n32-clements-s9-a4-b4-e0.05 done\n"}
+,{"stream_name":"stdout","time":9189.993389907,"data":"E4-fmnist-n32-clements-s0-a5-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":9358.323660034,"data":"E4-fmnist-n32-clements-s1-a6-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":9537.028734661,"data":"E4-fmnist-n32-clements-s3-a4-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":9710.197695333,"data":"E4-fmnist-n32-clements-s4-a5-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":9883.266312017,"data":"E4-fmnist-n32-clements-s5-a6-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":10065.199580089,"data":"E4-fmnist-n32-clements-s7-a4-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":10240.667285311,"data":"E4-fmnist-n32-clements-s8-a5-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":10415.942741121,"data":"E4-fmnist-n32-clements-s9-a6-b4-e0.1 done\n"}
+,{"stream_name":"stdout","time":10609.584045855,"data":"E4-fmnist-n32-clements-s1-a4-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":10793.026014931,"data":"E4-fmnist-n32-clements-s2-a5-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":10974.251665167,"data":"E4-fmnist-n32-clements-s3-a6-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":11165.452107809,"data":"E4-fmnist-n32-clements-s5-a4-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":11350.326812627,"data":"E4-fmnist-n32-clements-s6-a5-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":11532.908520551,"data":"E4-fmnist-n32-clements-s7-a6-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":11723.750258225,"data":"E4-fmnist-n32-clements-s9-a4-b6-e0.01 done\n"}
+,{"stream_name":"stdout","time":11907.448578807,"data":"E4-fmnist-n32-clements-s0-a5-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":12085.792174717,"data":"E4-fmnist-n32-clements-s1-a6-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":12273.202049164,"data":"E4-fmnist-n32-clements-s3-a4-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":12453.109790734,"data":"E4-fmnist-n32-clements-s4-a5-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":12634.384420931,"data":"E4-fmnist-n32-clements-s5-a6-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":12826.611939155,"data":"E4-fmnist-n32-clements-s7-a4-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":13005.828011513,"data":"E4-fmnist-n32-clements-s8-a5-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":13181.753330331,"data":"E4-fmnist-n32-clements-s9-a6-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":13373.312171007,"data":"E4-fmnist-n32-clements-s1-a4-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":13554.075625302,"data":"E4-fmnist-n32-clements-s2-a5-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":13734.618984255,"data":"E4-fmnist-n32-clements-s3-a6-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":13924.526218145,"data":"E4-fmnist-n32-clements-s5-a4-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":14104.28270696,"data":"E4-fmnist-n32-clements-s6-a5-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":14282.244780906,"data":"E4-fmnist-n32-clements-s7-a6-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":14472.662778092,"data":"E4-fmnist-n32-clements-s9-a4-b6-e0.05 done\n"}
+,{"stream_name":"stdout","time":14653.180750614,"data":"E4-fmnist-n32-clements-s0-a5-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":14830.807278635,"data":"E4-fmnist-n32-clements-s1-a6-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":15019.980699202,"data":"E4-fmnist-n32-clements-s3-a4-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":15199.045365706,"data":"E4-fmnist-n32-clements-s4-a5-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":15377.487335333,"data":"E4-fmnist-n32-clements-s5-a6-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":15566.970873464,"data":"E4-fmnist-n32-clements-s7-a4-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":15748.552580641,"data":"E4-fmnist-n32-clements-s8-a5-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":15933.842940076,"data":"E4-fmnist-n32-clements-s9-a6-b6-e0.1 done\n"}
+,{"stream_name":"stdout","time":16243.636733583,"data":"E4-fmnist-n32-reck-s1-a4-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":16546.247014508,"data":"E4-fmnist-n32-reck-s2-a5-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":16846.897444489,"data":"E4-fmnist-n32-reck-s3-a6-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":17161.180227728,"data":"E4-fmnist-n32-reck-s5-a4-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":17464.85544511,"data":"E4-fmnist-n32-reck-s6-a5-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":17769.747980782,"data":"E4-fmnist-n32-reck-s7-a6-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":18078.061126686,"data":"E4-fmnist-n32-reck-s9-a4-b3-e0.03 done\n"}
+,{"stream_name":"stdout","time":18388.244294809,"data":"E4-fmnist-n32-reck-s0-a5-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":18693.529955571,"data":"E4-fmnist-n32-reck-s1-a6-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":19007.70485017,"data":"E4-fmnist-n32-reck-s3-a4-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":19310.490071613,"data":"E4-fmnist-n32-reck-s4-a5-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":19607.34150674,"data":"E4-fmnist-n32-reck-s5-a6-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":19919.675623432,"data":"E4-fmnist-n32-reck-s7-a4-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":20222.564192398,"data":"E4-fmnist-n32-reck-s8-a5-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":20521.084383166,"data":"E4-fmnist-n32-reck-s9-a6-b4-e0.03 done\n"}
+,{"stream_name":"stdout","time":20839.809639846,"data":"E4-fmnist-n32-reck-s1-a4-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":21145.56440511,"data":"E4-fmnist-n32-reck-s2-a5-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":21453.517098232,"data":"E4-fmnist-n32-reck-s3-a6-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":21786.139128395,"data":"E4-fmnist-n32-reck-s5-a4-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":22103.772368662,"data":"E4-fmnist-n32-reck-s6-a5-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":22407.611979582,"data":"E4-fmnist-n32-reck-s7-a6-b6-e0.03 done\n"}
+,{"stream_name":"stdout","time":22725.388366123,"data":"E4-fmnist-n32-reck-s9-a4-b6-e0.03 done\n"}
+,{"stream_name":"stderr","time":22730.164949857,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":22730.164992974,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":22730.580340837,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":22730.580377708,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":22731.661189162,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22733.155540955,"data":"[NbConvertApp] Writing 375955 bytes to __results__.html\n"}
+]

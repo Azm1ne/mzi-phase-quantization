@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":5.98655641,"data":"torch 2.11.0+cpu threads 2 owner=kaggle-user-08 commit=b1153f6f520764d7c48528c0f20d8ed1db992cbb\n"}
+,{"stream_name":"stderr","time":15.692914068,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\r 32%|███▏      | 8.39M/26.4M [00:00\u003c00:00, 81.6MB/s]\r 91%|█████████ | 24.0M/26.4M [00:00\u003c00:00, 125MB/s] \r100%|██████████| 26.4M/26.4M [00:00\u003c00:00, 116MB/s]\n"}
+,{"stream_name":"stderr","time":16.30894369,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 3.45MB/s]\n"}
+,{"stream_name":"stderr","time":16.518811789,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 58.0MB/s]\n"}
+,{"stream_name":"stderr","time":16.720064781,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 24.8MB/s]\n"}
+,{"stream_name":"stdout","time":138.676535837,"data":"E3x-fmnist-n32-s0-haar done\n"}
+,{"stream_name":"stdout","time":256.882746059,"data":"E3x-fmnist-n32-s1-haar done\n"}
+,{"stream_name":"stdout","time":374.46804493,"data":"E3x-fmnist-n32-s2-haar done\n"}
+,{"stream_name":"stdout","time":492.231191689,"data":"E3x-fmnist-n32-s3-haar done\n"}
+,{"stream_name":"stdout","time":609.799050022,"data":"E3x-fmnist-n32-s4-haar done\n"}
+,{"stream_name":"stdout","time":727.123293632,"data":"E3x-fmnist-n32-s5-haar done\n"}
+,{"stream_name":"stdout","time":845.332372648,"data":"E3x-fmnist-n32-s6-haar done\n"}
+,{"stream_name":"stdout","time":963.293947411,"data":"E3x-fmnist-n32-s7-haar done\n"}
+,{"stream_name":"stdout","time":1080.800049617,"data":"E3x-fmnist-n32-s8-haar done\n"}
+,{"stream_name":"stdout","time":1198.947204603,"data":"E3x-fmnist-n32-s9-haar done\n"}
+,{"stream_name":"stderr","time":1203.438437807,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1203.438477834,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1203.782197479,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1203.7822283,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1204.782041167,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1206.131865457,"data":"[NbConvertApp] Writing 377968 bytes to __results__.html\n"}
+]

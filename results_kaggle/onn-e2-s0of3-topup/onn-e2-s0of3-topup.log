@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":6.771486846,"data":"torch 2.11.0+cpu threads 2 owner=kaggle-user-05 commit=03b7a406162809c55a8503d745efa4b3e2eca841\n"}
+,{"stream_name":"stderr","time":18.661596515,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\r  0%|          | 32.8k/26.4M [00:00\u003c01:50, 238kB/s]\r  0%|          | 65.5k/26.4M [00:00\u003c01:52, 235kB/s]\r  0%|          | 131k/26.4M [00:00\u003c01:17, 341kB/s] \r  1%|          | 197k/26.4M [00:00\u003c01:07, 390kB/s]\r  1%|▏         | 393k/26.4M [00:00\u003c00:34, 755kB/s]\r  3%|▎         | 688k/26.4M [00:00\u003c00:21, 1.21MB/s]\r  5%|▌         | 1.38M/26.4M [00:00\u003c00:10, 2.41MB/s]\r 11%|█         | 2.79M/26.4M [00:01\u003c00:04, 4.84MB/s]\r 21%|██        | 5.47M/26.4M [00:01\u003c00:02, 9.30MB/s]\r 36%|███▌      | 9.57M/26.4M [00:01\u003c00:01, 15.3MB/s]\r 52%|█████▏    | 13.7M/26.4M [00:01\u003c00:00, 19.7MB/s]\r 64%|██████▍   | 17.0M/26.4M [00:01\u003c00:00, 20.8MB/s]\r 80%|███████▉  | 21.1M/26.4M [00:01\u003c00:00, 23.2MB/s]\r 96%|█████████▌| 25.3M/26.4M [00:01\u003c00:00, 25.0MB/s]\r100%|██████████| 26.4M/26.4M [00:01\u003c00:00, 13.4MB/s]\n"}
+,{"stream_name":"stderr","time":19.918077807,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 209kB/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 208kB/s]\n"}
+,{"stream_name":"stderr","time":21.768430146,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\r  1%|          | 32.8k/4.42M [00:00\u003c00:18, 233kB/s]\r  1%|▏         | 65.5k/4.42M [00:00\u003c00:18, 232kB/s]\r  3%|▎         | 131k/4.42M [00:00\u003c00:12, 338kB/s] \r  4%|▍         | 197k/4.42M [00:00\u003c00:10, 388kB/s]\r  7%|▋         | 328k/4.42M [00:00\u003c00:07, 582kB/s]\r 15%|█▍        | 655k/4.42M [00:00\u003c00:03, 1.17MB/s]\r 29%|██▉       | 1.28M/4.42M [00:00\u003c00:01, 2.22MB/s]\r 52%|█████▏    | 2.29M/4.42M [00:01\u003c00:00, 3.81MB/s]\r100%|██████████| 4.42M/4.42M [00:01\u003c00:00, 3.89MB/s]\n"}
+,{"stream_name":"stderr","time":22.513825243,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 13.5MB/s]\n"}
+,{"stream_name":"stdout","time":423.527093066,"data":"E2-fmnist-n32-reck-s6-nat-0.05 done\n"}
+,{"stream_name":"stdout","time":772.826821527,"data":"E2-fmnist-n32-reck-s7-qat-b5 done\n"}
+,{"stream_name":"stdout","time":1120.160983638,"data":"E2-fmnist-n32-reck-s7-qatnat-b4 done\n"}
+,{"stream_name":"stdout","time":1462.53727831,"data":"E2-fmnist-n32-reck-s8-qat-b2 done\n"}
+,{"stream_name":"stdout","time":1825.192178697,"data":"E2-fmnist-n32-reck-s8-qat-b8 done\n"}
+,{"stream_name":"stdout","time":2226.189436925,"data":"E2-fmnist-n32-reck-s8-natq-b6 done\n"}
+,{"stream_name":"stdout","time":2575.800971053,"data":"E2-fmnist-n32-reck-s8-qatnat-b5 done\n"}
+,{"stream_name":"stdout","time":2916.741421674,"data":"E2-fmnist-n32-reck-s9-qat-b2 done\n"}
+,{"stream_name":"stdout","time":3275.298515753,"data":"E2-fmnist-n32-reck-s9-qat-b7 done\n"}
+,{"stream_name":"stdout","time":3682.493207529,"data":"E2-fmnist-n32-reck-s9-natq-b3 done\n"}
+,{"stream_name":"stdout","time":4086.37736721,"data":"E2-fmnist-n32-reck-s9-natq-b7 done\n"}
+,{"stream_name":"stdout","time":4443.009135289,"data":"E2-fmnist-n32-reck-s9-qatnat-b5 done\n"}
+,{"stream_name":"stderr","time":4447.95978404,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4447.959834247,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4448.369240368,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4448.369400732,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4449.418110139,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4450.930262441,"data":"[NbConvertApp] Writing 377179 bytes to __results__.html\n"}
+]

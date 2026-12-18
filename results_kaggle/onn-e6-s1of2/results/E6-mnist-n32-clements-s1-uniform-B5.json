@@ -1,0 +1,59 @@
+{
+ "kind": "wnet",
+ "cfg": {
+  "run_id": "E6-mnist-n32-clements-s1-uniform-B5",
+  "exp": "E6",
+  "dataset": "mnist",
+  "n": 32,
+  "seed": 1,
+  "mesh": "clements",
+  "regime": "mixed",
+  "b": null,
+  "grid": {
+   "theta": "eps",
+   "phi": "eps"
+  },
+  "nat_sigma": null,
+  "eps": null,
+  "r": null,
+  "lr": null,
+  "epochs": null,
+  "batch": null,
+  "fp32_from": "E1-mnist-n32-s1",
+  "alloc": "uniform",
+  "budget": 5
+ },
+ "metrics": {
+  "test": {
+   "clements": {
+    "5": {
+     "0.0": [
+      0.8371999859809875
+     ]
+    }
+   }
+  },
+  "alloc": {
+   "mean_bits": 5.0,
+   "hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1984,
+    0,
+    0,
+    0
+   ],
+   "spearman_sens_alpha": 0.06597961268627084
+  }
+ },
+ "provenance": {
+  "sim_sha256": "3339de2567dc10dff143a16c22edca597ba36718ce54f065eea5f587c43eabe0",
+  "git_commit": "c71c5e16f078074dcc84a9a7e736e458d88fdc8a",
+  "account": "kaggle-user-06",
+  "kernel": "onn-e6-s1of2",
+  "wall_s": 0.524653434753418
+ }
+}
